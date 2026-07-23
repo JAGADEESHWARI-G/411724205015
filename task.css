@@ -1,0 +1,41 @@
+nav{
+    display:flex;
+    flex-direction:row;
+    gap: 100px;
+    padding:50px;
+    background-color:plum;
+    border-radius:50px;
+}
+.herosection{
+    display:flex;
+    gap: 500px;
+}
+img{
+    height:300px;
+    width:300px;
+    border-radius:300px;
+}
+#projects{
+    font-size: xx-large;
+    font-style: italic;
+    font-weight:600;
+}
+#my-img{
+    height: 500px;
+    width: 300px;
+}
+#one{
+    display:flex;
+    gap:250px;
+}
+.one{
+    display:flex;
+    gap: 25px;
+    margin:50px;
+}
+footer{
+    margin-top: 100px;
+    padding:100px;
+    display:flex;
+    
+}
